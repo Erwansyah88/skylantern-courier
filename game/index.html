@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Skylantern Courier: thread golden lantern rings over a dawn archipelago and land the little mail plane on Lantern Island.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='%23ffbe5a'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23ff7a3c'/%3E%3C/svg%3E">
+<title>Skylantern Courier — Dawn Over the Archipelago</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720"></canvas>
+
+  <section id="title-card" aria-label="Game title">
+    <p class="eyebrow">A dawn delivery flight</p>
+    <h1>SKYLANTERN<br><span>COURIER</span></h1>
+    <p class="tagline">
+      Thread the golden lantern rings over the archipelago, keep your
+      little mail plane out of the sea, then grease the landing on
+      Lantern Island before the fuel runs dry.
+    </p>
+    <button id="start-button" type="button">Take off&nbsp; ✈</button>
+    <p class="keys">
+      <b>W / S</b> throttle &nbsp;·&nbsp; <b>← →</b> bank &nbsp;·&nbsp;
+      <b>↑ ↓</b> climb / dive &nbsp;·&nbsp; <b>Shift</b> boost<br>
+      <b>Space</b> air-brake &nbsp;·&nbsp; <b>Mouse</b> gentle steer &nbsp;·&nbsp;
+      <b>P</b> pause &nbsp;·&nbsp; <b>M</b> sound
+    </p>
+  </section>
+
+  <section id="end-card" hidden aria-label="Flight result">
+    <p class="eyebrow" id="end-eyebrow">Flight complete</p>
+    <h2 id="end-title">Delivered!</h2>
+    <p id="end-detail"></p>
+    <button id="again-button" type="button">Fly again</button>
+  </section>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
